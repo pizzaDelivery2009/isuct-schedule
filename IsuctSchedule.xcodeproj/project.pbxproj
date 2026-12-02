@@ -3,57 +3,812 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 46;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1A2B3C4D5E6F000000000012 /* IsuctScheduleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F000000000010 /* IsuctScheduleApp.swift */; };
-		1A2B3C4D5E6F000000000013 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F000000000011 /* RootView.swift */; };
+		04F38E1F10DE745C849C2DE8 /* ScheduleKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5A2204E26539D66B21410D21 /* ScheduleKit */; };
+		0E175A584A3688D1F525FCCF /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DB77FAC4AB708B1F2221CEF /* Foundation.framework */; };
+		112366DF3C429AA73C7EBA4F /* GroupSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FA942C18FA177244C57DC4B /* GroupSearchView.swift */; };
+		1A6A51DE93EA5BFC571B7419 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0938F002081C469931E362D0 /* RootView.swift */; };
+		1B80DD2003698850816FD64F /* IsuctWatchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DDEC21D8592596342D22D54 /* IsuctWatchUITests.swift */; };
+		2AD4142CC18EEDA75DBDAB97 /* IsuctWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61E2F891558B706E4F1EEABC /* IsuctWidgetBundle.swift */; };
+		2CDFC4168C141DC5DC18112B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DB77FAC4AB708B1F2221CEF /* Foundation.framework */; };
+		36D750CAC954122D42E60AAA /* ScheduleKit in Frameworks */ = {isa = PBXBuildFile; productRef = BDEE080646282D055DA326FE /* ScheduleKit */; };
+		44B064F4AAB202E429E8C168 /* GroupsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04EF220BDBD6182B217F403F /* GroupsListView.swift */; };
+		6018EA05C3C8B60F56F55990 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D1D2DBD3DEF76C00D15F3C1 /* Foundation.framework */; };
+		61DD3EA83D5F05451A7B06D0 /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D63FD2508B2E26900EE97DE /* ScheduleView.swift */; };
+		643F2128750237C48DA71B09 /* TodayProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 011541EBCEB56185118DE702 /* TodayProvider.swift */; };
+		898BF2688C066ADCD0EEED96 /* WatchRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 433B22DFE2C975246B904562 /* WatchRootView.swift */; };
+		96A52EE43A2F00F57EEEBFB2 /* TodayWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDA730F08B8FD1ABD48B0B83 /* TodayWidgetView.swift */; };
+		98A183D4E8FA951A275E3EF8 /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D63FD2508B2E26900EE97DE /* ScheduleView.swift */; };
+		AA882CDBC8A5A36392D9C87F /* IsuctScheduleUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9DC8B35AFAAF445F21BED5C /* IsuctScheduleUITests.swift */; };
+		ACCEE858EE8DE17483163384 /* IsuctWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = CB2C6198F3B7EE3AF6BAA126 /* IsuctWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B5207E32D4A0DF4D48D17EEB /* IsuctWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD71D47B2CD174DBAAF8AD69 /* IsuctWatchApp.swift */; };
+		BAFF704EBD3E67BE1A8E3097 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D1D2DBD3DEF76C00D15F3C1 /* Foundation.framework */; };
+		C13F0B6E55BF8EB36F083CF1 /* GroupsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04EF220BDBD6182B217F403F /* GroupsListView.swift */; };
+		C74D9416740E22720DAA1A32 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DB77FAC4AB708B1F2221CEF /* Foundation.framework */; };
+		C9969A1524606EFDF0750A6C /* ScheduleKit in Frameworks */ = {isa = PBXBuildFile; productRef = BF4DBA403B9C0C675473B4D8 /* ScheduleKit */; };
+		F7F741E69F2E189087AD9253 /* GroupSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FA942C18FA177244C57DC4B /* GroupSearchView.swift */; };
+		F9B5F2214AB2A47B8E072E93 /* IsuctScheduleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 418F1C0D8240F42E571FD67A /* IsuctScheduleApp.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		71C75DD6C6FA91EA41F7E580 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 70EA23299221B4C342FC68E9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 801DD111CC25BD7F26DF091B;
+			remoteInfo = IsuctWatch;
+		};
+		86C490851D4FC922FAA835BB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 70EA23299221B4C342FC68E9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 336AFEAA7A3E9DC34EF8B325;
+			remoteInfo = IsuctWidget;
+		};
+		B07156255475498618B1673B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 70EA23299221B4C342FC68E9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C1CF55AEB79D0C2782D6FB6B;
+			remoteInfo = IsuctSchedule;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2B7C604563F25B432B70F950 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				ACCEE858EE8DE17483163384 /* IsuctWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
-		1A2B3C4D5E6F000000000004 /* IsuctSchedule.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IsuctSchedule.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		1A2B3C4D5E6F000000000010 /* IsuctScheduleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IsuctScheduleApp.swift; sourceTree = "<group>"; };
-		1A2B3C4D5E6F000000000011 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		011541EBCEB56185118DE702 /* TodayProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TodayProvider.swift; sourceTree = "<group>"; };
+		04EF220BDBD6182B217F403F /* GroupsListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GroupsListView.swift; sourceTree = "<group>"; };
+		0938F002081C469931E362D0 /* RootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		0D63FD2508B2E26900EE97DE /* ScheduleView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
+		1DDEC21D8592596342D22D54 /* IsuctWatchUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IsuctWatchUITests.swift; sourceTree = "<group>"; };
+		247ED33F9B3AC57E661E3D69 /* IsuctSchedule.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IsuctSchedule.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D1D2DBD3DEF76C00D15F3C1 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3FA942C18FA177244C57DC4B /* GroupSearchView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GroupSearchView.swift; sourceTree = "<group>"; };
+		418F1C0D8240F42E571FD67A /* IsuctScheduleApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IsuctScheduleApp.swift; sourceTree = "<group>"; };
+		433B22DFE2C975246B904562 /* WatchRootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchRootView.swift; sourceTree = "<group>"; };
+		458B86056D6D7977694E1832 /* IsuctWatchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IsuctWatchUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		61E2F891558B706E4F1EEABC /* IsuctWidgetBundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IsuctWidgetBundle.swift; sourceTree = "<group>"; };
+		7420A0CB224174EE3F8DE44E /* IsuctWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IsuctWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DB77FAC4AB708B1F2221CEF /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		81FBE3A3CEF92120534147E6 /* IsuctSchedule.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = IsuctSchedule.entitlements; sourceTree = "<group>"; };
+		87C80FEA16DFB0E55EBFE029 /* IsuctWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = IsuctWidget.entitlements; sourceTree = "<group>"; };
+		9990522E3817751AE3A2CFC0 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AD71D47B2CD174DBAAF8AD69 /* IsuctWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IsuctWatchApp.swift; sourceTree = "<group>"; };
+		B4FFD4F9CA3FCE24E5D35FDB /* IsuctScheduleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IsuctScheduleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B9DC8B35AFAAF445F21BED5C /* IsuctScheduleUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IsuctScheduleUITests.swift; sourceTree = "<group>"; };
+		CB2C6198F3B7EE3AF6BAA126 /* IsuctWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = IsuctWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDA730F08B8FD1ABD48B0B83 /* TodayWidgetView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TodayWidgetView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		1A2B3C4D5E6F000000000008 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		0983104DC10DD08DC279C181 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6018EA05C3C8B60F56F55990 /* Foundation.framework in Frameworks */,
+				04F38E1F10DE745C849C2DE8 /* ScheduleKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3F676E3351A4CE50D16C9D77 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E175A584A3688D1F525FCCF /* Foundation.framework in Frameworks */,
+				36D750CAC954122D42E60AAA /* ScheduleKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8AE9D5A6D44B6189FA69FFC4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C74D9416740E22720DAA1A32 /* Foundation.framework in Frameworks */,
+				C9969A1524606EFDF0750A6C /* ScheduleKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B607379868DA15D63D321E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2CDFC4168C141DC5DC18112B /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EF1F479E71AE51F0006D888F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BAFF704EBD3E67BE1A8E3097 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		1A2B3C4D5E6F000000000002 = {isa = PBXGroup; children = (1A2B3C4D5E6F000000000005 /* IsuctSchedule */, 1A2B3C4D5E6F000000000003 /* Products */); sourceTree = "<group>"; };
-		1A2B3C4D5E6F000000000003 /* Products */ = {isa = PBXGroup; children = (1A2B3C4D5E6F000000000004 /* IsuctSchedule.app */); name = Products; sourceTree = "<group>"; };
-		1A2B3C4D5E6F000000000005 /* IsuctSchedule */ = {isa = PBXGroup; children = (1A2B3C4D5E6F000000000010 /* IsuctScheduleApp.swift */, 1A2B3C4D5E6F000000000011 /* RootView.swift */); path = IsuctSchedule; sourceTree = "<group>"; };
+		056FF144E002D0516F6A4A3E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1DBE8EF144F5722859E02DD7 /* iOS */,
+				66FF6838A4029AA329D43017 /* watchOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		1A27C3BD94F3A1DDA820D8F9 /* IsuctWidget */ = {
+			isa = PBXGroup;
+			children = (
+				61E2F891558B706E4F1EEABC /* IsuctWidgetBundle.swift */,
+				011541EBCEB56185118DE702 /* TodayProvider.swift */,
+				EDA730F08B8FD1ABD48B0B83 /* TodayWidgetView.swift */,
+				87C80FEA16DFB0E55EBFE029 /* IsuctWidget.entitlements */,
+				9990522E3817751AE3A2CFC0 /* Info.plist */,
+			);
+			name = IsuctWidget;
+			path = IsuctWidget;
+			sourceTree = "<group>";
+		};
+		1ADA6C501E4A198B12B3C6B0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				247ED33F9B3AC57E661E3D69 /* IsuctSchedule.app */,
+				B4FFD4F9CA3FCE24E5D35FDB /* IsuctScheduleUITests.xctest */,
+				CB2C6198F3B7EE3AF6BAA126 /* IsuctWidget.appex */,
+				7420A0CB224174EE3F8DE44E /* IsuctWatch.app */,
+				458B86056D6D7977694E1832 /* IsuctWatchUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1DBE8EF144F5722859E02DD7 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				7DB77FAC4AB708B1F2221CEF /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		66FF6838A4029AA329D43017 /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				2D1D2DBD3DEF76C00D15F3C1 /* Foundation.framework */,
+			);
+			name = watchOS;
+			sourceTree = "<group>";
+		};
+		7ACB09B73C54D7672DCFA62B = {
+			isa = PBXGroup;
+			children = (
+				1ADA6C501E4A198B12B3C6B0 /* Products */,
+				056FF144E002D0516F6A4A3E /* Frameworks */,
+				88A3638A38016AE7D2B85737 /* IsuctSchedule */,
+				9B1A9F91FBA9A063270ABABE /* IsuctScheduleUITests */,
+				1A27C3BD94F3A1DDA820D8F9 /* IsuctWidget */,
+				7FF2FE7210DD70C40DC1E48D /* IsuctWatch */,
+				BFD1B09DF946397A5352650B /* IsuctWatchUITests */,
+			);
+			sourceTree = "<group>";
+		};
+		7FF2FE7210DD70C40DC1E48D /* IsuctWatch */ = {
+			isa = PBXGroup;
+			children = (
+				AD71D47B2CD174DBAAF8AD69 /* IsuctWatchApp.swift */,
+				433B22DFE2C975246B904562 /* WatchRootView.swift */,
+			);
+			name = IsuctWatch;
+			path = IsuctWatch;
+			sourceTree = "<group>";
+		};
+		88A3638A38016AE7D2B85737 /* IsuctSchedule */ = {
+			isa = PBXGroup;
+			children = (
+				3FA942C18FA177244C57DC4B /* GroupSearchView.swift */,
+				04EF220BDBD6182B217F403F /* GroupsListView.swift */,
+				418F1C0D8240F42E571FD67A /* IsuctScheduleApp.swift */,
+				0938F002081C469931E362D0 /* RootView.swift */,
+				0D63FD2508B2E26900EE97DE /* ScheduleView.swift */,
+				81FBE3A3CEF92120534147E6 /* IsuctSchedule.entitlements */,
+			);
+			name = IsuctSchedule;
+			path = IsuctSchedule;
+			sourceTree = "<group>";
+		};
+		9B1A9F91FBA9A063270ABABE /* IsuctScheduleUITests */ = {
+			isa = PBXGroup;
+			children = (
+				B9DC8B35AFAAF445F21BED5C /* IsuctScheduleUITests.swift */,
+			);
+			name = IsuctScheduleUITests;
+			path = IsuctScheduleUITests;
+			sourceTree = "<group>";
+		};
+		BFD1B09DF946397A5352650B /* IsuctWatchUITests */ = {
+			isa = PBXGroup;
+			children = (
+				1DDEC21D8592596342D22D54 /* IsuctWatchUITests.swift */,
+			);
+			name = IsuctWatchUITests;
+			path = IsuctWatchUITests;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		1A2B3C4D5E6F000000000006 /* IsuctSchedule */ = {isa = PBXNativeTarget; buildConfigurationList = 1A2B3C4D5E6F00000000000D /* Build configuration list for PBXNativeTarget "IsuctSchedule" */; buildPhases = (1A2B3C4D5E6F000000000007 /* Sources */, 1A2B3C4D5E6F000000000008 /* Frameworks */, 1A2B3C4D5E6F000000000009 /* Resources */); buildRules = (); dependencies = (); name = IsuctSchedule; productName = IsuctSchedule; productReference = 1A2B3C4D5E6F000000000004 /* IsuctSchedule.app */; productType = "com.apple.product-type.application"; };
+		336AFEAA7A3E9DC34EF8B325 /* IsuctWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 62142F55FC68AD5D54E349B6 /* Build configuration list for PBXNativeTarget "IsuctWidget" */;
+			buildPhases = (
+				BDC7C9EB8D92C088AAD61538 /* Sources */,
+				8AE9D5A6D44B6189FA69FFC4 /* Frameworks */,
+				FE13B057EEB8CCADA9103B22 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IsuctWidget;
+			packageProductDependencies = (
+				BF4DBA403B9C0C675473B4D8 /* ScheduleKit */,
+			);
+			productName = IsuctWidget;
+			productReference = CB2C6198F3B7EE3AF6BAA126 /* IsuctWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		3820AAF3B13947C0258F9EEB /* IsuctWatchUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6633F21B95F36F48234B98B /* Build configuration list for PBXNativeTarget "IsuctWatchUITests" */;
+			buildPhases = (
+				842BC9035FD95ABB4AC55240 /* Sources */,
+				EF1F479E71AE51F0006D888F /* Frameworks */,
+				50573FEA3CECCD2131B95973 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C17C09EFDC1A6DC07345C0BA /* PBXTargetDependency */,
+			);
+			name = IsuctWatchUITests;
+			productName = IsuctWatchUITests;
+			productReference = 458B86056D6D7977694E1832 /* IsuctWatchUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		75F815899CAB1030A92770C4 /* IsuctScheduleUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7096E263CEA2E72C4DC6CB82 /* Build configuration list for PBXNativeTarget "IsuctScheduleUITests" */;
+			buildPhases = (
+				DB473F7B1E8E6B9CCA3CD459 /* Sources */,
+				8B607379868DA15D63D321E8 /* Frameworks */,
+				F5D87B5A09CAEBDC9B7B5321 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				88DA32898A6C3F4728B57521 /* PBXTargetDependency */,
+			);
+			name = IsuctScheduleUITests;
+			productName = IsuctScheduleUITests;
+			productReference = B4FFD4F9CA3FCE24E5D35FDB /* IsuctScheduleUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		801DD111CC25BD7F26DF091B /* IsuctWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0D72E6EBDE4350EA68E6B671 /* Build configuration list for PBXNativeTarget "IsuctWatch" */;
+			buildPhases = (
+				D5CB8414D475608CCB91F541 /* Sources */,
+				0983104DC10DD08DC279C181 /* Frameworks */,
+				F9B95E16E7EEA7570ED6A01A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IsuctWatch;
+			packageProductDependencies = (
+				5A2204E26539D66B21410D21 /* ScheduleKit */,
+			);
+			productName = IsuctWatch;
+			productReference = 7420A0CB224174EE3F8DE44E /* IsuctWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C1CF55AEB79D0C2782D6FB6B /* IsuctSchedule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE393534CE0999551B62C1F9 /* Build configuration list for PBXNativeTarget "IsuctSchedule" */;
+			buildPhases = (
+				F41F811FBFF101CB5CC19B0E /* Sources */,
+				3F676E3351A4CE50D16C9D77 /* Frameworks */,
+				B7A5BFE44B234B0BBF382469 /* Resources */,
+				2B7C604563F25B432B70F950 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				837232265EAF7D4B77BA264C /* PBXTargetDependency */,
+			);
+			name = IsuctSchedule;
+			packageProductDependencies = (
+				BDEE080646282D055DA326FE /* ScheduleKit */,
+			);
+			productName = IsuctSchedule;
+			productReference = 247ED33F9B3AC57E661E3D69 /* IsuctSchedule.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		1A2B3C4D5E6F000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 2700; LastUpgradeCheck = 2700; TargetAttributes = {1A2B3C4D5E6F000000000006 = {CreatedOnToolsVersion = 27.2;};};}; buildConfigurationList = 1A2B3C4D5E6F00000000000A /* Build configuration list for PBXProject "IsuctSchedule" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 1A2B3C4D5E6F000000000002; productRefGroup = 1A2B3C4D5E6F000000000003 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (1A2B3C4D5E6F000000000006 /* IsuctSchedule */); };
+		70EA23299221B4C342FC68E9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 9FFE125A9E5EA6979E0A5083 /* Build configuration list for PBXProject "IsuctSchedule" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7ACB09B73C54D7672DCFA62B;
+			minimizedProjectReferenceProxies = 0;
+			packageReferences = (
+				B4F1EAD5C34476C28F064954 /* XCLocalSwiftPackageReference "ScheduleKit" */,
+			);
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 1ADA6C501E4A198B12B3C6B0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C1CF55AEB79D0C2782D6FB6B /* IsuctSchedule */,
+				75F815899CAB1030A92770C4 /* IsuctScheduleUITests */,
+				336AFEAA7A3E9DC34EF8B325 /* IsuctWidget */,
+				801DD111CC25BD7F26DF091B /* IsuctWatch */,
+				3820AAF3B13947C0258F9EEB /* IsuctWatchUITests */,
+			);
+		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		1A2B3C4D5E6F000000000009 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		50573FEA3CECCD2131B95973 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7A5BFE44B234B0BBF382469 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5D87B5A09CAEBDC9B7B5321 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9B95E16E7EEA7570ED6A01A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE13B057EEB8CCADA9103B22 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		1A2B3C4D5E6F000000000007 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (1A2B3C4D5E6F000000000012 /* IsuctScheduleApp.swift in Sources */, 1A2B3C4D5E6F000000000013 /* RootView.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+		842BC9035FD95ABB4AC55240 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B80DD2003698850816FD64F /* IsuctWatchUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDC7C9EB8D92C088AAD61538 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2AD4142CC18EEDA75DBDAB97 /* IsuctWidgetBundle.swift in Sources */,
+				643F2128750237C48DA71B09 /* TodayProvider.swift in Sources */,
+				96A52EE43A2F00F57EEEBFB2 /* TodayWidgetView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5CB8414D475608CCB91F541 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5207E32D4A0DF4D48D17EEB /* IsuctWatchApp.swift in Sources */,
+				898BF2688C066ADCD0EEED96 /* WatchRootView.swift in Sources */,
+				C13F0B6E55BF8EB36F083CF1 /* GroupsListView.swift in Sources */,
+				F7F741E69F2E189087AD9253 /* GroupSearchView.swift in Sources */,
+				61DD3EA83D5F05451A7B06D0 /* ScheduleView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB473F7B1E8E6B9CCA3CD459 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA882CDBC8A5A36392D9C87F /* IsuctScheduleUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F41F811FBFF101CB5CC19B0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				112366DF3C429AA73C7EBA4F /* GroupSearchView.swift in Sources */,
+				44B064F4AAB202E429E8C168 /* GroupsListView.swift in Sources */,
+				F9B5F2214AB2A47B8E072E93 /* IsuctScheduleApp.swift in Sources */,
+				1A6A51DE93EA5BFC571B7419 /* RootView.swift in Sources */,
+				98A183D4E8FA951A275E3EF8 /* ScheduleView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		837232265EAF7D4B77BA264C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = IsuctWidget;
+			target = 336AFEAA7A3E9DC34EF8B325 /* IsuctWidget */;
+			targetProxy = 86C490851D4FC922FAA835BB /* PBXContainerItemProxy */;
+		};
+		88DA32898A6C3F4728B57521 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = IsuctSchedule;
+			target = C1CF55AEB79D0C2782D6FB6B /* IsuctSchedule */;
+			targetProxy = B07156255475498618B1673B /* PBXContainerItemProxy */;
+		};
+		C17C09EFDC1A6DC07345C0BA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = IsuctWatch;
+			target = 801DD111CC25BD7F26DF091B /* IsuctWatch */;
+			targetProxy = 71C75DD6C6FA91EA41F7E580 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
-		1A2B3C4D5E6F00000000000B /* Debug */ = {
+		139F96177D0CF9C3B796C5AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = IsuctWidget/IsuctWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 56XR2NH7ZV;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IsuctWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Расписание ИГХТУ";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctschedule.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1E72F68DEBD16EF5B61B6796 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2641BBE8EE59FF366E83527C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = IsuctSchedule/IsuctSchedule.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 56XR2NH7ZV;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctschedule;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		30841EF58167A6F2C2287DE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 56XR2NH7ZV;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctschedule.watch.uitests;
+				SDKROOT = watchos;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = IsuctWatch;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		3977B634D54626910C027072 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 56XR2NH7ZV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctscheduleUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = IsuctSchedule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		722D0732E3107C1AD377C9EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 56XR2NH7ZV;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctschedule.watch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		BAAFCB3388922D6E3405B9C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 56XR2NH7ZV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctscheduleUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = IsuctSchedule;
+			};
+			name = Debug;
+		};
+		C9B0164265F3A918739D6E2C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 56XR2NH7ZV;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctschedule.watch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		CA1EE0676EF9635AC635B3B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = IsuctWidget/IsuctWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 56XR2NH7ZV;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IsuctWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Расписание ИГХТУ";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctschedule.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DEFDCA6CA776E8467D67A739 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = IsuctSchedule/IsuctSchedule.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 56XR2NH7ZV;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctschedule;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DF8C1515CB4E82407DF44C5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 56XR2NH7ZV;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctschedule.watch.uitests;
+				SDKROOT = watchos;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = IsuctWatch;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		E8B503C6479CA12529C58BF4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
@@ -61,111 +816,105 @@
 					"DEBUG=1",
 					"$(inherited)",
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
-		};
-		1A2B3C4D5E6F00000000000C /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_NO_COMMON_BLOCKS = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		1A2B3C4D5E6F00000000000E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 56XR2NH7ZV;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Расписание";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctschedule;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		1A2B3C4D5E6F00000000000F /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 56XR2NH7ZV;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Расписание";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ru.pizzadelivery2009.isuctschedule;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1A2B3C4D5E6F00000000000A /* Build configuration list for PBXProject "IsuctSchedule" */ = {
+		0D72E6EBDE4350EA68E6B671 /* Build configuration list for PBXNativeTarget "IsuctWatch" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				1A2B3C4D5E6F00000000000B /* Debug */,
-				1A2B3C4D5E6F00000000000C /* Release */,
+				C9B0164265F3A918739D6E2C /* Release */,
+				722D0732E3107C1AD377C9EE /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		1A2B3C4D5E6F00000000000D /* Build configuration list for PBXNativeTarget "IsuctSchedule" */ = {
+		62142F55FC68AD5D54E349B6 /* Build configuration list for PBXNativeTarget "IsuctWidget" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				1A2B3C4D5E6F00000000000E /* Debug */,
-				1A2B3C4D5E6F00000000000F /* Release */,
+				CA1EE0676EF9635AC635B3B7 /* Release */,
+				139F96177D0CF9C3B796C5AC /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7096E263CEA2E72C4DC6CB82 /* Build configuration list for PBXNativeTarget "IsuctScheduleUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3977B634D54626910C027072 /* Release */,
+				BAAFCB3388922D6E3405B9C7 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9FFE125A9E5EA6979E0A5083 /* Build configuration list for PBXProject "IsuctSchedule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8B503C6479CA12529C58BF4 /* Debug */,
+				1E72F68DEBD16EF5B61B6796 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6633F21B95F36F48234B98B /* Build configuration list for PBXNativeTarget "IsuctWatchUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30841EF58167A6F2C2287DE3 /* Release */,
+				DF8C1515CB4E82407DF44C5C /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE393534CE0999551B62C1F9 /* Build configuration list for PBXNativeTarget "IsuctSchedule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2641BBE8EE59FF366E83527C /* Release */,
+				DEFDCA6CA776E8467D67A739 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B4F1EAD5C34476C28F064954 /* XCLocalSwiftPackageReference "ScheduleKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ScheduleKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5A2204E26539D66B21410D21 /* ScheduleKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B4F1EAD5C34476C28F064954 /* XCLocalSwiftPackageReference "ScheduleKit" */;
+			productName = ScheduleKit;
+		};
+		BDEE080646282D055DA326FE /* ScheduleKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B4F1EAD5C34476C28F064954 /* XCLocalSwiftPackageReference "ScheduleKit" */;
+			productName = ScheduleKit;
+		};
+		BF4DBA403B9C0C675473B4D8 /* ScheduleKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B4F1EAD5C34476C28F064954 /* XCLocalSwiftPackageReference "ScheduleKit" */;
+			productName = ScheduleKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 1A2B3C4D5E6F000000000001 /* Project object */;
+	rootObject = 70EA23299221B4C342FC68E9 /* Project object */;
 }
